@@ -1,0 +1,1 @@
+https://pipelines.actions.githubusercontent.com/glh755BYarfqfHqrHSMSseh7H3b7GNfzJGeEu1Lf8GgY7DVltx/_apis/pipelines/1/runs/451/signedartifactscontent?artifactName=legado%20apk&urlExpires=2020-08-30T00%3A30%3A21.9213738Z&urlSigningMethod=HMACV1&urlSignature=JFe9HnK8%2FJR29CHwlR2AEmp3j2HZqYYXy7KiUjq%2FkcY%3D
