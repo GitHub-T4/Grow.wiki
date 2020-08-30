@@ -1,1 +1,1 @@
-https://github.com/gedoor/legado/suites/1118160441/artifacts/15801134
+https://pipelines.actions.githubusercontent.com/glh755BYarfqfHqrHSMSseh7H3b7GNfzJGeEu1Lf8GgY7DVltx/_apis/pipelines/1/runs/462/signedartifactscontent?artifactName=legado%20apk&urlExpires=2020-08-30T14%3A02%3A02.6514344Z&urlSigningMethod=HMACV1&urlSignature=SkTovo9kUeIe4jfMlzuYFbR9csDOVNu1UAeRfE79mdw%3D
